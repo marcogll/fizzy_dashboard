@@ -1,23 +1,42 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo.svg" width="110" alt="Fizzy Dashboard">
+  <a href="https://soul23.mx">
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_wh.png">
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_blk.png">
+      <img
+        src="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_blk.png"
+        width="110"
+        alt="Soul:23">
+    </picture>
+  </a>
 </p>
 
 <h1 align="center">Fizzy Dashboard</h1>
 
 <p align="center">
-  Dashboard de gestión de proyectos y tracking de desempeño de personal.
+  Dashboard de gestión de proyectos y tracking de desempeño del personal.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Node.js-3a3a3a?style=flat-square&logo=nodedotjs&logoColor=green" alt="Node.js">
-  <img src="https://img.shields.io/badge/Express-3a3a3a?style=flat-square&logo=express&logoColor=white" alt="Express">
-  <img src="https://img.shields.io/badge/JavaScript-3a3a3a?style=flat-square&logo=javascript&logoColor=yellow" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML5-3a3a3a?style=flat-square&logo=html5&logoColor=orange" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-3a3a3a?style=flat-square&logo=css3&logoColor=blue" alt="CSS3">
-  <img src="https://img.shields.io/badge/Catppuccin-3a3a3a?style=flat-square&logo=catppuccin&logoColor=pink" alt="Catppuccin">
+  <img src="https://img.shields.io/badge/Node.js-3a3a3a?style=flat-square&logo=nodedotjs&logoColor=white">
+  <img src="https://img.shields.io/badge/Express-3a3a3a?style=flat-square&logo=express&logoColor=white">
+  <img src="https://img.shields.io/badge/JavaScript-3a3a3a?style=flat-square&logo=javascript&logoColor=white">
+  <img src="https://img.shields.io/badge/HTML5-3a3a3a?style=flat-square&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS3-3a3a3a?style=flat-square&logo=css3&logoColor=white">
+  <img src="https://img.shields.io/badge/Catppuccin-3a3a3a?style=flat-square&logo=catppuccin&logoColor=white">
 </p>
 
 ---
+
+## Description
+
+Dashboard de gestión de proyectos y tracking de desempeño del personal: motor de estadísticas para evaluar productividad, APIs de backend y generación de tablas y reportes operativos.
+
+Construido con Node.js y Express con tema Catppuccin.
 
 ## Descripción
 
