@@ -17,6 +17,9 @@
 
 <h1 align="center">Fizzy Dashboard</h1>
 
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 <p align="center">
   Dashboard de gestión de proyectos y tracking de desempeño del personal.
 </p>
